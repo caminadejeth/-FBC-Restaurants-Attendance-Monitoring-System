@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@keyframes blink-green {
+  0%, 100% {
+    opacity: 1;
+    background-color: #ecfdf5;
+    border-color: #10b981;
+    color: #064e3b;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.7);
+  }
+  50% {
+    opacity: 0.5;
+    background-color: #d1fae5;
+    border-color: #34d399;
+    color: #065f46;
+    box-shadow: 0 0 2px rgba(16, 185, 129, 0.2);
+  }
+}
+
+.blinking-green-badge {
+  animation: blink-green 1.1s infinite ease-in-out;
+}
+
